@@ -1,4 +1,91 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html><html><head><script>
+  (() => {
+    const param = new URLSearchParams(window.location.search).get("scoutTheme");
+    const theme =
+      param || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+    document.documentElement.setAttribute("data-theme", theme);
+  })();
+</script><style>:root {
+  color-scheme: light;
+  --cp-bg: #f7f4ef;
+  --cp-bg-elevated: #fcfbf8;
+  --cp-surface: #ffffff;
+  --cp-surface-soft: #f5f5f5;
+  --cp-border: #dedede;
+  --cp-border-strong: #919191;
+  --cp-text: #242424;
+  --cp-text-muted: #5c5c5c;
+  --cp-text-soft: #6f6f6f;
+  --cp-accent: #b11f4b;
+  --cp-accent-hover: #9a1a41;
+  --cp-accent-soft: rgba(177, 31, 75, 0.08);
+  --cp-accent-fg: #ffffff;
+  --cp-success: #16a34a;
+  --cp-danger: #dc2626;
+  --cp-warning: #f59e0b;
+  --cp-link: #0078d4;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.12);
+  --cp-overlay: rgba(255, 255, 255, 0.8);
+  --cp-panel: rgba(255, 255, 255, 0.86);
+  --cp-panel-strong: rgba(255, 255, 255, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.55);
+  --cp-highlight: rgba(177, 31, 75, 0.12);
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --cp-bg: #3d3b3a;
+  --cp-bg-elevated: #343231;
+  --cp-surface: #292929;
+  --cp-surface-soft: #2e2e2e;
+  --cp-border: #474747;
+  --cp-border-strong: #5f5f5f;
+  --cp-text: #dedede;
+  --cp-text-muted: #919191;
+  --cp-text-soft: #b0b0b0;
+  --cp-accent: #fd8ea1;
+  --cp-accent-hover: #fb7b91;
+  --cp-accent-soft: rgba(253, 142, 161, 0.14);
+  --cp-accent-fg: #1a1a1a;
+  --cp-success: #4ade80;
+  --cp-danger: #f87171;
+  --cp-warning: #fbbf24;
+  --cp-link: #4da6ff;
+  --cp-shadow: 0 18px 48px rgba(0, 0, 0, 0.32);
+  --cp-overlay: rgba(41, 41, 41, 0.88);
+  --cp-panel: rgba(41, 41, 41, 0.72);
+  --cp-panel-strong: rgba(41, 41, 41, 0.96);
+  --cp-sheen: rgba(255, 255, 255, 0.04);
+  --cp-highlight: rgba(253, 142, 161, 0.12);
+}
+.music-toggle {
+  position: fixed;
+  z-index: 110;
+  top: max(12px, env(safe-area-inset-top));
+  right: max(12px, env(safe-area-inset-right));
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid var(--cp-border-strong);
+  border-radius: 10px;
+  background: var(--cp-panel-strong);
+  color: var(--cp-accent);
+  font: 600 12px/1.2 "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif;
+  cursor: pointer;
+}
+.music-toggle svg { width: 17px; height: 17px; flex: none; }
+.music-toggle:focus-visible { outline: 2px solid var(--cp-accent); outline-offset: 3px; }
+html.gated .music-toggle { display: none; }
+.music-credit {
+  padding: 0 24px calc(24px + env(safe-area-inset-bottom));
+  margin: 0;
+  text-align: center;
+  color: var(--cp-text-muted);
+  font: 11px/1.6 "Segoe UI", Aptos, Calibri, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.music-credit a { color: var(--cp-text-muted); text-decoration: underline; text-underline-offset: 2px; }
+</style><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>Krishnendu and Bijinraj Wedding Invite</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Pinyon+Script&display=swap">
@@ -233,6 +320,7 @@ html.gated,html.gated body{overflow:hidden;height:100%}
     <p class="big s" style="margin-top:6px">Sreejith, Aiswarya &amp; Sreedhani</p>
     <p class="it" style="margin-top:14px">Presents in blessings only</p>
   </section>
+<p class="music-credit">Music: <a href="https://peritune.com/blog/2016/07/13/piano_refreshing/" target="_blank" rel="noopener">Piano Refreshing</a> by PeriTune, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>. Audio unmodified.</p>
 </main>
 
 <script>
@@ -298,4 +386,48 @@ var WHEN = new Date("2027-01-24T09:30:00+05:30");
 })();
 </script>
 
+<audio id="invitation-music" preload="none" loop src="piano-refreshing.mp3"></audio>
+<button id="music-toggle" class="music-toggle" type="button" aria-label="Play background music">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l10-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="16" cy="16" r="3"/></svg>
+  <span id="music-label">Play music</span>
+</button>
+<script>(() => {
+  const music = document.getElementById("invitation-music");
+  const button = document.getElementById("music-toggle");
+  const label = document.getElementById("music-label");
+  const gate = document.getElementById("gate");
+  let gateAttempted = false;
+  music.volume = 0.3;
+
+  function update() {
+    const playing = !music.paused;
+    label.textContent = playing ? "Pause music" : "Play music";
+    button.setAttribute("aria-label", playing ? "Pause background music" : "Play background music");
+  }
+  function start() {
+    const result = music.play();
+    if (result && typeof result.catch === "function") result.catch(update);
+  }
+  function openWithMusic() {
+    if (gateAttempted) return;
+    gateAttempted = true;
+    start();
+  }
+  gate.addEventListener("click", openWithMusic);
+  gate.addEventListener("keydown", event => {
+    if (event.key === "Enter" || event.key === " ") openWithMusic();
+  });
+  button.addEventListener("click", () => {
+    if (music.paused) start();
+    else { music.pause(); update(); }
+  });
+  music.addEventListener("play", update);
+  music.addEventListener("pause", update);
+  music.addEventListener("error", () => {
+    label.textContent = "Music unavailable";
+    button.setAttribute("aria-label", "Background music unavailable");
+  });
+  update();
+})();
+</script>
 </body></html>
